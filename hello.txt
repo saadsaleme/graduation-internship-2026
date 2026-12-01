@@ -2,3 +2,4 @@ Hello Git!
 This is my first Git practise project.
 I am learning version control for my graduation internship.
 Today I learned how to create a repository and make my first commit.
+I am now learning how to work with Git branches.
