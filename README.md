@@ -20,3 +20,15 @@ This repository contains my Git and GitHub practice exercises for my graduation 
 
 ## Internship Period
 November 16 - December 17, 2026
+
+## GitHub Collaboration Skills
+
+During this internship, I am learning how to use GitHub
+for collaborative software development.
+
+My practical activities include:
+- Creating and managing GitHub branches.
+- Editing project documentation.
+- Creating pull requests.
+- Reviewing and merging changes.
+- Synchronizing local and remote repositories.
