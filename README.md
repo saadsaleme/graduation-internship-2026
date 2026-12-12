@@ -1,34 +1,60 @@
 # Graduation Internship 2026
 
 ## Project Overview
-This repository contains my Git and GitHub practice exercises for my graduation internship at Hubei University of Technology.
+
+This repository documents my practical learning activities and exercises in Git and GitHub during my graduation internship at Hubei University of Technology.
+
+The project focuses on understanding version control, managing repositories, working with branches, and using GitHub collaboration features.
 
 ## Learning Objectives
-- Understand Git version control.
-- Practice Git commands.
-- Learn branching and merging.
-- Use GitHub for project management.
-- Improve project documentation skills.
 
-## Practical Work
-- Git installation and configuration
-- Repository initialization
-- File tracking and commits
-- Git history and diff
-- Branch creation and merging
-- Connecting Git to GitHub
+- Understand the fundamentals of Git and distributed version control.
+- Learn essential Git commands for managing projects.
+- Track file changes and maintain commit history.
+- Create, manage, and merge Git branches.
+- Connect local repositories to remote GitHub repositories.
+- Synchronize local and remote repositories using push and pull.
+- Understand GitHub issues and pull request workflows.
+- Improve technical documentation using Markdown.
 
-## Internship Period
-November 16 - December 17, 2026
+## Practical Work Completed
+
+The following activities have been practised and documented:
+
+- Git installation and configuration.
+- Repository initialization and cloning.
+- File tracking, staging, and committing changes.
+- Inspecting repository history using Git Log.
+- Checking repository status using Git Status.
+- Comparing file changes using Git Diff.
+- Creating and managing branches.
+- Switching between branches and merging changes.
+- Connecting local repositories to GitHub.
+- Synchronizing repositories using Git Push and Git Pull.
+- Updating and improving README documentation.
+- Managing GitHub issues and labels.
+- Creating and merging a pull request in a personal repository.
+- Forking an external repository and cloning the fork locally.
+- Creating a feature branch and opening a pull request to the original repository.
 
 ## GitHub Collaboration Skills
 
-During this internship, I am learning how to use GitHub
-for collaborative software development.
+During this internship, I have practised using GitHub collaboration features to understand how developers manage and contribute to software projects.
 
-My practical activities include:
+My activities include:
+
 - Creating and managing GitHub branches.
-- Editing project documentation.
-- Creating pull requests.
-- Reviewing and merging changes.
+- Editing and maintaining project documentation.
+- Creating and managing issues.
+- Opening and reviewing pull requests.
+- Understanding repository forks and contributions.
 - Synchronizing local and remote repositories.
+- Reviewing changes before merging.
+
+## Internship Period
+
+November 16 – December 17, 2026
+
+## Repository Purpose
+
+This repository serves as a record of my practical Git and GitHub learning progress throughout the graduation internship. It demonstrates the version control commands, repository management techniques, and collaboration workflows practised during the training.
