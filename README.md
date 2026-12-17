@@ -68,7 +68,7 @@ This repository serves as a record of my practical Git and GitHub learning progr
 | Week 1 | Git fundamentals | Completed |
 | Week 2 | GitHub collaborative workflows | Completed |
 | Week 3 | Advanced collaboration | Completed |
-| Week 4 | Documentation and publishing | In progress |
+| Week 4 | Documentation and publishing | Completed |
 
 ## Essential Git Commands
 
@@ -86,9 +86,9 @@ git push origin main
 - [x] Work with branches and pull requests
 - [x] Practise forking and issue management
 - [x] Explore GitHub social features
-- [ ] Publish a GitHub Pages website
-- [ ] Create a release and generate a DOI
-- [ ] Create project Wiki documentation
+- [x] Publish a GitHub Pages website
+- [x] Create a release and generate a DOI
+- [x] Create project Wiki documentation
 
 ## Learning Resources
 
