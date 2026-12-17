@@ -1,5 +1,7 @@
 # Graduation Internship 2026
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25311313.svg)](https://doi.org/10.5281/zenodo.25311313)
+
 ## Project Overview
 
 This repository documents my practical learning activities and exercises in Git and GitHub during my graduation internship at Hubei University of Technology.
